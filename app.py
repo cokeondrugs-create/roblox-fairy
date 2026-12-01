@@ -9,7 +9,7 @@ CHAT_ID = os.environ.get("CHAT_ID")
 
 @app.get("/")
 def home():
-return "Access service online"
+    return "Access service online"
 
 @app.post("/launch")
 def launch():
