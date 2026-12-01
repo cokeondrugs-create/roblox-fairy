@@ -9,11 +9,11 @@ CHAT_ID = os.environ.get("CHAT_ID")
 
 @app.get("/")
 def home():
-    return "Access service online"
+return "Access service online"
 
 @app.post("/launch")
 def launch():
-    data = request.get_json(silent=True) or {}
+data = request.get_json(silent=True) or {}
 user_id = str(data.get("user_id", ""))
 username = str(data.get("username", "Unknown"))
 
@@ -34,5 +34,3 @@ if BOT_TOKEN and CHAT_ID:
     )
 
 return jsonify({"approved": True})
-if name == "main":
-app.run(host="0.0.0.0", port=10000)
