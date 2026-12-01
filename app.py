@@ -13,7 +13,7 @@ def home():
 
 @app.post("/launch")
 def launch():
-data = request.get_json(silent=True) or {}
+    data = request.get_json(silent=True) or {}
 user_id = str(data.get("user_id", ""))
 username = str(data.get("username", "Unknown"))
 
