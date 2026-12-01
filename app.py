@@ -34,3 +34,5 @@ if BOT_TOKEN and CHAT_ID:
     )
 
 return jsonify({"approved": True})
+if name == "main":
+app.run(host="0.0.0.0", port=int(os.environ.get("PORT", 8080)))
